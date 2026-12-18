@@ -11,7 +11,7 @@
         </ul>
       </td>
       <td width="40%" align="center">
-        <img src="https://media1.tenor.com/m/ygEJHVnTsEMAAAAd/chika-fujiwara.gif" width="100%" />
+        <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExdjFicHRnZWNhN2E4Nzh4YWs4NGxzNDA4a3B0N3FjbmV3YnBzbXVxbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/NLLERM3CF07XJpu5cq/giphy.gif" width="100%" />
       </td>
     </tr>
   </table>
